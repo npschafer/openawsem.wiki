@@ -1,4 +1,4 @@
-1. The output pdb file can be converted to the standard pdb file with the following script
+1. The output pdb file with residue name NGP(not glycine nor Proline), IGL(is Glycine) can be converted to the standard pdb file with the following script
 python ~/openawsem/helperFunctions/convertOpenmmTrajectoryToStandardMovie.py movie.pdb
 2. If want to fixed the randomness in the simulation. you need to set the random seed in two places.
 * after the definition of integrator, add integrator.setRandomNumberSeed(A_NUMBER_AS_RANDOM_SEED)
