@@ -1,0 +1,2 @@
+# 1. The protein should be first embedded into the bilayer.
+If you have the pdb id, you can download the protein from Orientations of Proteins in Membranes (OPM) database. (https://opm.phar.umich.edu) If you have you own protein, you can use the PPM SERVER which can embed your protein relative to the membrane bilayer. (https://opm.phar.umich.edu/ppm_server)
